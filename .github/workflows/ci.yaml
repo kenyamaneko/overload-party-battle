@@ -1,7 +1,7 @@
 name: CI
 
 # PR の品質ゲート。main への push では test-catalog.yaml から呼ばれ、
-# テスト観点カタログの元になる。
+# テストケースカタログの元になる。
 on:
   pull_request:
     branches: [main]

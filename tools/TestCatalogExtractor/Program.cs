@@ -15,7 +15,7 @@ foreach (var filePath in Directory.EnumerateFiles(testsRoot, "*.cs", SearchOptio
 var json = JsonSerializer.Serialize(records, new JsonSerializerOptions { WriteIndented = true });
 await File.WriteAllTextAsync(outputPath, json);
 
-Console.WriteLine($"{records.Count} 件のテスト観点レコードを {outputPath} に出力しました。");
+Console.WriteLine($"{records.Count} 件のテストケースレコードを {outputPath} に出力しました。");
 
 static string GetRequiredArg(string[] args, string name)
 {

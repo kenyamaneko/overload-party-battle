@@ -1,6 +1,6 @@
 namespace OverloadParty.Battle.TestCatalogExtractor.Tests;
 
-[Trait("対象", "テスト観点レコード抽出")]
+[Trait("対象", "テストケースレコード抽出")]
 public class BehaviorCaseExtractorTests
 {
     [Fact(DisplayName = "クラスにTraitとFactがあるとき、対象とケース名を1件抽出する")]

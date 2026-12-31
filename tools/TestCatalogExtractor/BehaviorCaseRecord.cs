@@ -3,7 +3,7 @@ using System.Text.Json.Serialization;
 namespace OverloadParty.Battle.TestCatalogExtractor;
 
 /// <summary>
-/// テスト観点カタログの中間 JSON レコード。common の csharp-json パーサが読む形式。
+/// テストケースカタログの中間 JSON レコード。common の csharp-json パーサが読む形式。
 /// </summary>
 /// <param name="Target">テスト対象の要素 (<c>[Trait("対象", ...)]</c> の値)。</param>
 /// <param name="Groups">

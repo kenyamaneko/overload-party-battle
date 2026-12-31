@@ -7,7 +7,7 @@ namespace OverloadParty.Battle.TestCatalogExtractor;
 
 /// <summary>
 /// battle のテストソースを構文解析し、<c>[Trait]</c> / <c>[Fact|Theory(DisplayName)]</c> から
-/// テスト観点カタログの中間レコードを抽出する。
+/// テストケースカタログの中間レコードを抽出する。
 /// </summary>
 public static class BehaviorCaseExtractor
 {
@@ -19,7 +19,7 @@ public static class BehaviorCaseExtractor
     private static readonly string[] AllowedNormalOrAbnormalValues = { "正常系", "異常系" };
 
     /// <summary>
-    /// 1 ファイル分の C# ソースからテスト観点レコードを抽出する。
+    /// 1 ファイル分の C# ソースからテストケースレコードを抽出する。
     /// </summary>
     /// <param name="sourceText">解析対象の C# ソースコード全文。</param>
     /// <param name="relativeSourcePath">レコードの Source に書き込む、tests ルートからの相対パス。</param>

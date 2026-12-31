@@ -1,6 +1,6 @@
-name: Test viewpoint catalog
+name: Test case catalog
 
-# main の状態のテスト名からテスト観点カタログを作り、GitHub Pages に公開する。
+# main の状態のテスト名からテストケースカタログを作り、GitHub Pages に公開する。
 on:
   push:
     branches: [main]
@@ -21,7 +21,7 @@ jobs:
     secrets: inherit
 
   publish:
-    name: Publish test viewpoint catalog
+    name: Publish test case catalog
     needs: test
     if: needs.test.outputs.code-changed == 'true'
     runs-on: ubuntu-latest
@@ -40,10 +40,10 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: test-catalog-source
-      - name: Render test viewpoint catalog
+      - name: Render test case catalog
         uses: kenyamaneko/overload-party-common/.github/actions/test-catalog@main
         with:
-          title: battle テスト観点カタログ
+          title: battle テストケースカタログ
           sections: |
             外から見た振る舞い:battle:csharp-json:test-catalog-source.json:OverloadParty.Battle.Engine.Tests/,OverloadParty.Battle.Npc.Tests/,OverloadParty.Battle.Server.Tests/
             内部の挙動:battle:csharp-json:test-catalog-source.json:OverloadParty.Battle.Data.Tests/,OverloadParty.Battle.Models.Tests/,OverloadParty.Battle.Service.Tests/
